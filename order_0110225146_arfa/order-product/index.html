@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Pemesanan Barang</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="icon" href="https://www.citypng.com/public/uploads/preview/download-hd-shopping-cart-black-logo-icon-png-701751694973932xwblxf69dg.png" type="image/x-icon">
+    </head>
+
+    <body>
+        <div id="navigation-box">
+            <a href="#">Home</a>|
+            <a href="#">Generate Link</a>|
+            <a href="#">Transaction History</a>|
+            <a href="#">Policy</a>|
+            <a href="#">Logout</a>
+        </div>
+        <div id="product-image">
+            <p style="margin-top: 90px;">Product Image</p>
+            <button type="button" id="upload-button">Upload Image</button>
+        </div>
+        <div id="order-box">
+            <form action="output.php" method="post" id="product-order">
+                <div class="order-field">
+                    <div id="title-field">
+                        <label for="title"><span>Title Here</span></label>
+                        <input type="text" id="title" name="title" required min="4" placeholder="Masukkan Nama Barang Anda">
+                    </div>
+                    <div id="description-field">
+                        <label for="description"><span>Description </span></label>
+                        <textarea id="description" name="description" minlength="10" 
+                        maxlength="500" rows="4" cols="40" placeholder="Insert Your Product Description"></textarea>
+                    </div>
+                    <div id="price-field">
+                        <label for="price"><span>Price </span></label>
+                        <input type="tel" id="price" name="price" min="1000" placeholder="Insert Price Here" required>
+                    </div>
+                    <div id="payment-type">
+                        <label for="payment"><span>Payment Type</span></label>
+                        <select name="payment" id="payment" required>
+                            <option value="" disabled selected>Select Payment Type</option>
+                            <option value="Credit Card">Credit Card</option>
+                            <option value="Debit Card">Debit Card</option>
+                            <option value="E-Wallet">E-Wallet</option>
+                            <option value="Bank Transfer">Bank Transfer</option>
+                            <option value="Cash on Delivery">Cash on Delivery</option>
+                        </select>
+                    </div>
+                    <div id="account-field">
+                        <label for="account"><span>Account Number</span></label>
+                        <input type="text"id="account" name="account" min="12" placeholder="Insert Account Number" required>
+                    </div>
+                    <div id="bank-field">
+                        <label for="bank"><span>Bank</span></label>
+                        <input list="bank-list" id="bank" name="bank" placeholder="Choose your Bank" required>
+                        <datalist id="bank-list">
+                            <option value="BCA">
+                            <option value="BNI">
+                            <option value="BRI">
+                            <option value="Mandiri">
+                            <option value="CIMB Niaga">
+                            <option value="Permata Bank">
+                            <option value="Danamon">
+                            <option value="Panin Bank">
+                            <option value="OCBC NISP">
+                            <option value="UOB Indonesia">
+                        </datalist>
+                    </div>
+                    <div id="account-holder-field">
+                        <label for="account-holder"><span>Account Holder</span></label>
+                        <input type="text" id="account-holder" name="account-holder" required min="4" placeholder="Name Here">
+                    </div>
+                    <div id="transaction-field">
+                        <label for="transaction"><span>Transaction</span></label>
+                        <input type="number" id="transaction" name="transaction" min="1" max="10" value="1" required>
+                        <p class="note">*if transaction is for 3 person, choose 3 from the drop-down list</p>
+                    </div>
+                    <div id="send-to-phone">
+                        <label for="to-phone">
+                        <input type="checkbox" name="phone[]" id="to-phone" checked required>Send to Mobile Phone
+                        </label>
+                    </div>
+                    <div id="send-to-email">
+                        <label for="to-email">
+                        <input type="checkbox" name="email[]" id="to-email" checked required>Send to Email
+                        </label>
+                    </div>
+                    <div id="send-to-phone-area">
+                        <label for="phone-area"><span>Send to Mobile Phone</span></label>
+                        <input type="tel" id="phone-area" name="phone-area" required placeholder="Insert Phone Number">
+                    </div>
+                    <div id="send-to-email-area">
+                        <label for="email-area"><span>Send to Email</span></label>
+                        <input type="email" id="email-area" name="email-area" required placeholder="Insert Email Address">
+                    </div>
+                    <div class ="submit-button">
+                        <button type="submit" name="submit" id="submit">Create Link</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </body>
+</html>
