@@ -1,0 +1,124 @@
+fieldset {
+    margin: 0 auto;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 2%;
+}
+legend {
+    font-family: sans-serif;
+    font-size: 20px;
+}
+#profile-photo {
+    display: flex;
+    align-items: flex-start;
+}
+#profile-photo img {
+    width: 150px;
+    height: 200px;
+    border: none;
+    border-radius: 10%;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+#profile {
+    margin-left: 100px;
+    gap: 10px;
+}
+#profile h3 {
+    font-family: sans-serif;
+    font-size: 30px;
+    margin-top: 10;
+    margin-bottom: 0;
+}
+#profile h5 {
+    display: flex;
+    flex-direction: row;
+    margin: 15 0;
+    font-family: sans-serif;
+}
+#email-field label {
+    font-family: sans-serif;
+    font-size: 14px;
+    display: inline-block
+}
+#email-field a {
+    display: inline-block;
+    margin-left: 50px;
+}
+#telephone-field label {
+    font-family: sans-serif;
+    font-size: 14px;
+    display: inline-block;
+}
+#telephone-field h5 {
+    display: inline-block;
+    margin-left: 18px;
+}
+#categories {
+    position: absolute;
+    top: 50px;
+    right: 400px;
+    width: 90px;
+}
+#categories h5 {
+    font-family: sans-serif;
+    text-align: right;
+    line-height: 0.8;
+}
+#self-description {
+    font-family: sans-serif;
+    text-align: justify;
+}
+#media-field {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.video-field {
+    width: fit-content;
+}
+.video-field video {
+    border: none;
+    border-radius: 10%;
+}
+.video-field fieldset {
+    border: 2px solid black;
+    border-radius: 10%;
+}
+.gallery-field {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.gallery-field fieldset {
+    width: 200;
+    height: 200;
+    margin-left: 20px;
+    border: 2px solid black;
+    border-radius: 10%;
+}
+.gallery-field img {
+    width: 90x;
+    height: 90px;
+    margin-top: 6px;
+    margin-left: 4px;
+    border: none;
+    border-radius: 10%;
+
+}
+.attachments-field legend {
+    font-size: 15px;
+}
+.attachments-field fieldset {
+    width: 200;
+    height: 200;
+    border: 2px solid black;
+    border-radius: 10%;
+}
+.attachments-field a {
+    color: black;
+    line-height: 1.5;
+}
+.attachments-field i {
+    color: red;
+    margin-right: 10px;
+}
