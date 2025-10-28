@@ -1,0 +1,127 @@
+body {
+    font-family: sans-serif;
+    background-color: blanchedalmond;
+}
+#header {
+    background-color: burlywood;
+    height: 180px;
+    max-width: 1450px;
+    margin: auto;
+    border: 5px inset black;
+    border-radius: 10px;
+}
+#header h1 {
+    font-weight: bold;
+    color: blue;
+    text-align: center;
+    padding-top: 7px;
+    -webkit-text-stroke: 0.5px black;
+}
+#header blockquote {
+    font-weight: bold;
+    border: 3px dotted black;
+    border-radius: 10px;
+    background-color: orange;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 10px;
+    max-width: 800px;
+    padding: 10px 20px;
+}
+#soekarno {
+    font-weight: bolder;
+}
+#navigasi ul {
+    text-align: center;
+    border: 3px inset black;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 20px auto;
+    padding-right: 40px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    background-color: burlywood;
+}
+#navigasi li{
+    display: inline-block;
+    font-weight: bold;
+    margin: 0px 30px;
+}
+#navigasi a {
+    color: black;
+}
+.gambar {
+    text-align: center;
+    margin: auto;
+    max-width: fit-content;
+    border: 5px inset black;
+    border-radius: 10px;
+    background-color: burlywood;
+}
+.gambar img {
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+    border-radius: 5%;
+}
+.isi {
+    text-align: justify;
+    margin: 10px 30px;
+}
+.isi p {
+    font-size: medium;
+}
+#profil {
+    text-align: justify;
+    margin: 10px 30px;
+}
+#profil ul {
+    list-style-image: url('');
+}
+#beternak {
+    text-align: justify;
+    margin: 10px 30px;
+}
+.koleksi {
+    text-align: center;
+    margin: 50px;
+    border: 5px inset black;
+    border-radius: 10px;
+    background-color: burlywood;
+}
+.koleksi img {
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+    border-radius: 5%;
+}
+.promo {
+    text-align: center;
+    padding: 8px;
+    background-color: burlywood;
+    border: 5px inset black;
+    border-radius: 10px;
+}
+.promo h2 {
+    color: blue;
+    font-size: 35px;
+    -webkit-text-stroke: 0.5px black;
+}
+.promo h3 {
+    color: blueviolet;
+    font-size: 25px;
+    -webkit-text-stroke: 0.5px black;
+}
+.promo h4 {
+    color: crimson;
+    font-size: 20px;
+    -webkit-text-stroke: 0.5px black;
+}
+.promo ol {
+    list-style-type: none;
+}
+.promo li {
+    display: inline-block;
+    font-weight: bold;
+    margin: 0px 3px;
+}
