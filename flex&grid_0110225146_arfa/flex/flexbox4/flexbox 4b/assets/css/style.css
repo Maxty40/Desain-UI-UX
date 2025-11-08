@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: pink;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+header {
+    display: flex;
+    height: 10%;
+    background-color: turquoise;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+}
+.content {
+    display: flex;
+    flex-direction: row;
+    margin: 15px;
+    gap: 15px;
+}
+aside {
+    display: flex;
+    background-color: cadetblue;
+    width: 40%;
+    height: 600px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+article {
+    display: flex;
+    flex-direction: column;
+    background-color: palevioletred;
+    width: 60%;
+    height: 600px;
+    align-items: center;
+    justify-content: flex-end;
+    color: white;
+}
+.pict {
+    margin-bottom: 20px;
+}
+img {
+    width: 200px;
+    margin: 10px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+footer {
+    display: flex;
+    height: 10%;
+    background-color: turquoise;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+}
