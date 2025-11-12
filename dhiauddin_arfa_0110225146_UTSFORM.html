@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .title {
+            text-align: center;
+        }
+        .nav {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            list-style: none;
+            gap: 5px;
+        }
+        #data-seminar {
+            margin: 20px;
+        }
+        #data-seminar p {
+            margin: 5px;
+        }
+        fieldset {
+            margin-left: 20px;
+            max-width: 900px;
+            border-width: 3px;
+            border-color: black;
+        }
+        input[type="text"] {
+            border-width: 3px;
+            border-color: black;
+        }
+        select {
+            border-width: 3px;
+            border-color: black;
+        }
+        label {
+            display: inline-flex;
+            width: 100px;
+            margin-top: 20px;
+        }
+        button {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="title">Sistem Informasi Seminar Tugas Akhir - SISTA</h1>
+    <ul class="nav">
+        <li><a href="#">Home</a></li><b>></b>
+        <li><a href="#">Jadwal</a></li><b>></b>
+        <li><a href="#">Detail Jadwal</a></li><b>></b>
+        <li>Daftar Peserta</li>
+    </ul>
+    <div id="data-seminar">
+        <p>Mahasiswa Seminar : Diego Armando (0102002)</p>
+        <p>Judul : Rancang Bangun Aplikasi Seminar Tugas Akhir Bebasis Web Menggunakan MVC Framework</p>
+        <p>Waktu : Senin, 4 Januari 2021, 10:00</p>
+    </div>
+    <div id="form-peserta">
+        <form action="#" method="post">
+            <fieldset>
+            <legend>Form Peserta Seminar</legend>
+            <label for="nim" name="nim" id="nim">NIM :</label>
+            <input type="text"  name="nim" required><br>
+            <label for="nama" name="nama">Nama :</label>
+            <input type="text" id="nama" name="nama" required><br>
+            <label for="prodi" name="prodi">Prodi :</label>
+            <select id="prodi" name="prodi" required>
+                <option value="" disabled selected>Pilih prodi</option>
+                <option value="TI">Teknik Informatika</option>
+                <option value="SI">Sistem Informasi</option>
+                <option value="BD">Bisnis Digital</option>
+            </select><br>
+            <div id="daftar-program">
+                <label id="program" name="program">Program :</label>
+                <input type="radio" id="program" name="program" value="D3" required>D3
+                <input type="radio" id="program" name="program" value="S1-reguler" required>S1 Reguler
+                <input type="radio" id="program" name="program" value="D1-fast" required>S1 Fast Trackt
+                <input type="radio" id="program" name="program" value="S2" required>S2<br>
+            </div>
+            <button type="submit" id="button">Daftar</button>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>
