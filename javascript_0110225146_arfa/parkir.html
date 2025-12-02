@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menghitung Biaya Parkir</title>
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .container {
+            width: 400px;
+            height: auto;
+            margin: auto;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+        h2 {
+            text-align: center;
+        }
+        h4 {
+            margin-left: 10px;
+            margin-top: auto;
+        }
+        label, input {
+            margin-left: 10px;
+            margin-top: 10px;
+        }
+        input {
+            border: 2px solid black;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        button {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border: 2px solid black;
+            border-radius: 3px;
+            width: 90px;
+            height: 30px;
+            font-weight: bold;
+        }
+        hr {
+            margin-top: 10px;
+            width: 90%;
+            border-width: 2px;
+            border-style: solid;
+            border-color: black;
+            border-radius: 5px;
+        }
+        .hasil {
+            padding: 10px;
+        }
+        .hasil-output {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .hasil-output label {
+            flex: 0 0 150px;
+            margin: 0;
+            font-weight: bold;
+        }
+        .hasil-output span {
+            flex: 1;
+            margin-left: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Menghitung Biaya Parkir</h2>
+        <h4>Tarif Parkir 2 Jam Pertama = Rp. 3000</h4>
+        <h4>Tarif Per Jam Berikutnya = Rp. 1000</h4>
+        <label for="jam masuk">Jam Masuk</label>
+        <input type="time" id="jam_masuk">
+        <br>
+        <label for="jam keluar">Jam Keluar</label>
+        <input type="time" id="jam_keluar">
+        <br>
+        <button type="button" onclick="hitung_tarif()">Hitung Tarif</button>
+        <hr>
+        <div class="hasil">
+            <div class="hasil-output">
+                <label for="lama parkir">Lama Parkir :</label>
+                <span id="lama_parkir"></span>
+            </div>
+            <div class="hasil-output">
+                <label for="tarif parkir">Total Biaya Parkir :</label>
+                <span id="tarif_parkir"></span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function hitung_tarif()
+        {
+            let masuk = document.getElementById("jam_masuk").value;
+            let keluar = document.getElementById("jam_keluar").value;
+            let [jam_masuk, menit_masuk] = masuk.split(":").map(Number);
+            let [jam_keluar, menit_keluar] = keluar.split(":").map(Number);
+            console.log(jam_masuk, menit_masuk);
+            console.log(jam_keluar, menit_keluar);
+            if (jam_keluar < jam_masuk)
+            {
+                jam_keluar += 24;
+            } 
+            let durasi = jam_keluar - jam_masuk;
+            if (durasi === 0 && menit_keluar - menit_masuk < 0)
+            {
+                durasi = 24;
+            }
+            console.log(durasi);
+            let tarif;
+            if (durasi <= 2) 
+            {
+                tarif = 3000;
+            }
+            else
+            {
+                tarif = 3000 + (durasi - 2) * 1000;
+            }
+            document.getElementById("lama_parkir").innerHTML = durasi + " Jam<br>";
+            document.getElementById("tarif_parkir").innerHTML = "Rp. " + tarif;
+        }
+    </script>
+</body>
+</html>
