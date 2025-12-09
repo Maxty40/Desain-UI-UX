@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Kurs Rupiah - Mata Uang Asing</legend>
+        <table>
+            <thead>
+                <th>Masukkan Nilai</th>
+                <th>Valas</th>
+                <th>Nilai</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <input type="text" id="nilai">
+                    </td>
+                    <td>
+                        <select name="valas" id="valas">
+                            <option value="usd">US Dollar</option>
+                            <option value="rm">Ringgit Malaysia</option>
+                            <option value="usds">Dollar Singapur</option>
+                            <option value="eur">Euro</option>
+                            <option value="yen">Yen</option>
+                            <option value="ryl">Riyal Arab</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input type="text" id="rupiah" readonly>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </fieldset>
+    <script src="script.js"></script>
+</body>
+</html>

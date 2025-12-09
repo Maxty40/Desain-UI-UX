@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Picker</title>
+    <style>
+        #preview {
+            max-width: 200px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Image Picker</h1>
+    <div class="container">
+        <select name="hewan" id="hewanSelect" onchange="tampilGambar()">
+            <option value="" disabled selected hidden>Pilih Gambar Hewan</option>
+            <option value="Bison">Bison</option>
+            <option value="Sapi">Sapi</option>
+            <option value="Kerbau">Kerbau</option>
+            <option value="Banteng">Banteng</option>
+            <option value="Yak">Yak</option>
+            <option value="Kambing">Kambing</option>
+            <option value="Domba">Domba</option>
+        </select>
+        <img id="preview" src="">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
